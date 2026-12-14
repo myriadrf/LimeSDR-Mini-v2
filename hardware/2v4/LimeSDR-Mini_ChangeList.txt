@@ -1,5 +1,9 @@
 Changes:
-
+LimeSDR-Mini_2v4_DB_DFMr1:
+ - R62 pull-up changed from VCC1P8 to VCC3P3;
+ - BOM left the same
+ - Other DFM files fresh.
+ 
 LimeSDR-Mini_2v4_DB_DFMr0:
  - HW_VER changed to 7;
  - Changed VREF source to shunt type

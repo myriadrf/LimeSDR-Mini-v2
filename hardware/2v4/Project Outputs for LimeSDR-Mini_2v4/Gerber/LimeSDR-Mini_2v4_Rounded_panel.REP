@@ -2,6 +2,134 @@
 FileName = LimeSDR-Mini_2v4_Rounded_panel.GBR
 AutoAperture = True
 *************************************************************
+Generating : Top Pad Master
+      File : LimeSDR-Mini_2v4_Rounded_panel.GPT
+
+    Adding Layer      : Top
+
+    Adding Layer      : MultiLayer
+
+
+Used DCodes :
+    D10
+    D14
+    D15
+    D16
+    D17
+    D18
+    D19
+    D20
+    D21
+    D22
+    D23
+    D24
+    D25
+    D26
+    D27
+    D28
+    D29
+    D30
+    D31
+    D32
+    D33
+    D34
+    D35
+    D36
+    D37
+    D38
+    D39
+    D40
+    D41
+    D42
+    D43
+    D44
+    D45
+    D46
+    D47
+    D48
+    D49
+    D50
+    D51
+    D52
+    D53
+    D54
+    D68
+    D69
+    D70
+    D71
+    D72
+    D73
+    D74
+    D75
+*************************************************************
+
+*************************************************************
+Generating : Bottom Pad Master
+      File : LimeSDR-Mini_2v4_Rounded_panel.GPB
+
+    Adding Layer      : Bottom
+
+    Adding Layer      : MultiLayer
+
+
+Used DCodes :
+    D10
+    D14
+    D15
+    D16
+    D21
+    D22
+    D24
+    D29
+    D35
+    D37
+    D38
+    D39
+    D46
+    D48
+    D68
+    D69
+    D70
+    D71
+    D72
+    D73
+    D74
+    D75
+    D89
+    D90
+    D91
+    D92
+    D93
+    D94
+    D95
+    D96
+    D97
+    D98
+    D99
+    D100
+    D101
+    D102
+    D103
+    D104
+    D105
+    D106
+    D107
+    D108
+    D109
+    D110
+    D111
+    D112
+    D113
+    D114
+    D115
+    D116
+    D117
+    D118
+    D119
+    D120
+*************************************************************
+
+*************************************************************
 Generating : L3
       File : LimeSDR-Mini_2v4_Rounded_panel.G2
 
@@ -458,234 +586,6 @@ Used DCodes :
 *************************************************************
 
 *************************************************************
-Generating : L2
-      File : LimeSDR-Mini_2v4_Rounded_panel.G1
-
-    Adding Layer      : L2
-
-    Adding Layer      : MultiLayer
-
-
-Used DCodes :
-    D54
-    D69
-    D72
-    D75
-    D76
-    D77
-    D78
-*************************************************************
-
-*************************************************************
-Generating : Bottom Pad Master
-      File : LimeSDR-Mini_2v4_Rounded_panel.GPB
-
-    Adding Layer      : Bottom
-
-    Adding Layer      : MultiLayer
-
-
-Used DCodes :
-    D10
-    D14
-    D15
-    D16
-    D21
-    D22
-    D24
-    D29
-    D35
-    D37
-    D38
-    D39
-    D46
-    D48
-    D68
-    D69
-    D70
-    D71
-    D72
-    D73
-    D74
-    D75
-    D89
-    D90
-    D91
-    D92
-    D93
-    D94
-    D95
-    D96
-    D97
-    D98
-    D99
-    D100
-    D101
-    D102
-    D103
-    D104
-    D105
-    D106
-    D107
-    D108
-    D109
-    D110
-    D111
-    D112
-    D113
-    D114
-    D115
-    D116
-    D117
-    D118
-    D119
-    D120
-*************************************************************
-
-*************************************************************
-Generating : L7
-      File : LimeSDR-Mini_2v4_Rounded_panel.G6
-
-    Adding Layer      : L7
-
-    Adding Layer      : MultiLayer
-
-
-Used DCodes :
-    D54
-    D69
-    D72
-    D75
-    D76
-    D77
-    D78
-*************************************************************
-
-*************************************************************
-Generating : Top Pad Master
-      File : LimeSDR-Mini_2v4_Rounded_panel.GPT
-
-    Adding Layer      : Top
-
-    Adding Layer      : MultiLayer
-
-
-Used DCodes :
-    D10
-    D14
-    D15
-    D16
-    D17
-    D18
-    D19
-    D20
-    D21
-    D22
-    D23
-    D24
-    D25
-    D26
-    D27
-    D28
-    D29
-    D30
-    D31
-    D32
-    D33
-    D34
-    D35
-    D36
-    D37
-    D38
-    D39
-    D40
-    D41
-    D42
-    D43
-    D44
-    D45
-    D46
-    D47
-    D48
-    D49
-    D50
-    D51
-    D52
-    D53
-    D54
-    D68
-    D69
-    D70
-    D71
-    D72
-    D73
-    D74
-    D75
-*************************************************************
-
-*************************************************************
-Generating : L6
-      File : LimeSDR-Mini_2v4_Rounded_panel.G5
-
-    Adding Layer      : L6
-
-    Adding Layer      : MultiLayer
-
-
-Used DCodes :
-    D12
-    D13
-    D54
-    D55
-    D56
-    D59
-    D62
-    D63
-    D69
-    D72
-    D73
-    D75
-    D76
-    D77
-    D78
-    D81
-    D83
-    D85
-    D86
-    D87
-    D88
-*************************************************************
-
-*************************************************************
-Generating : L5
-      File : LimeSDR-Mini_2v4_Rounded_panel.G4
-
-    Adding Layer      : L5
-
-    Adding Layer      : MultiLayer
-
-
-Used DCodes :
-    D12
-    D54
-    D55
-    D56
-    D59
-    D62
-    D63
-    D65
-    D69
-    D72
-    D75
-    D76
-    D77
-    D78
-    D79
-    D80
-    D84
-*************************************************************
-
-*************************************************************
 Generating : Bottom
       File : LimeSDR-Mini_2v4_Rounded_panel.GBL
 
@@ -781,6 +681,55 @@ Used DCodes :
 *************************************************************
 
 *************************************************************
+Generating : L7
+      File : LimeSDR-Mini_2v4_Rounded_panel.G6
+
+    Adding Layer      : L7
+
+    Adding Layer      : MultiLayer
+
+
+Used DCodes :
+    D54
+    D69
+    D72
+    D75
+    D76
+    D77
+    D78
+*************************************************************
+
+*************************************************************
+Generating : L5
+      File : LimeSDR-Mini_2v4_Rounded_panel.G4
+
+    Adding Layer      : L5
+
+    Adding Layer      : MultiLayer
+
+
+Used DCodes :
+    D12
+    D54
+    D55
+    D56
+    D59
+    D62
+    D63
+    D65
+    D66
+    D69
+    D72
+    D75
+    D76
+    D77
+    D78
+    D79
+    D80
+    D84
+*************************************************************
+
+*************************************************************
 Generating : L4
       File : LimeSDR-Mini_2v4_Rounded_panel.G3
 
@@ -811,5 +760,57 @@ Used DCodes :
     D81
     D82
     D83
+*************************************************************
+
+*************************************************************
+Generating : L6
+      File : LimeSDR-Mini_2v4_Rounded_panel.G5
+
+    Adding Layer      : L6
+
+    Adding Layer      : MultiLayer
+
+
+Used DCodes :
+    D12
+    D13
+    D54
+    D55
+    D56
+    D59
+    D62
+    D63
+    D69
+    D72
+    D73
+    D75
+    D76
+    D77
+    D78
+    D81
+    D83
+    D85
+    D86
+    D87
+    D88
+*************************************************************
+
+*************************************************************
+Generating : L2
+      File : LimeSDR-Mini_2v4_Rounded_panel.G1
+
+    Adding Layer      : L2
+
+    Adding Layer      : MultiLayer
+
+
+Used DCodes :
+    D54
+    D69
+    D72
+    D75
+    D76
+    D77
+    D78
 *************************************************************
 

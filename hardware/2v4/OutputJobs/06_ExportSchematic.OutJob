@@ -189,7 +189,7 @@ Configuration11_Name1=OutputConfigurationParameter1
 Configuration11_Item1=Record=SchPrintView|ShowNoERC=True|ShowParamSet=True|ShowProbe=True|ShowBlanket=True|NoERCSymbolsToShow="Thin Cross","Thick Cross","Small Cross",Checkbox,Triangle|ShowNote=True|ShowNoteCollapsed=True|ExpandDesignator=True|ExpandNetLabel=False|ExpandPort=False|ExpandSheetNum=False|ExpandDocNum=False|PrintArea=0|PrintAreaRect.X1=0|PrintAreaRect.Y1=0|PrintAreaRect.X2=0|PrintAreaRect.Y2=0
 
 [PublishSettings]
-OutputFilePath2=E:\Saniok\Lime Micro\Lime PCBs\LimeSDR_Mini_2v4\Altium Designer design files\Project Outputs for LimeSDR-Mini_2v4\LimeSDR-Mini_2v3_Schematic_r0.PDF
+OutputFilePath2=D:\Projektai\Lime Microsystems\LimeSDR-Mini\github\hardware\2v4\Project Outputs for LimeSDR-Mini_2v4\LimeSDR-Mini_2v4_Schematic_r0.PDF
 ReleaseManaged2=1
 OutputBasePath2=Project Outputs for LimeSDR-Mini_2v4
 OutputPathMedia2=
@@ -197,7 +197,7 @@ OutputPathMediaValue2=
 OutputPathOutputer2=[Output Type]
 OutputPathOutputerPrefix2=
 OutputPathOutputerValue2=
-OutputFileName2=LimeSDR-Mini_2v4_Schematic_r0.PDF
+OutputFileName2=LimeSDR-Mini_2v4_Schematic_r1.PDF
 OutputFileNameMulti2=
 UseOutputNameForMulti2=0
 OutputFileNameSpecial2=
@@ -268,7 +268,7 @@ WmvVideoCodecName4=Windows Media Video V7
 WmvQuality4=80
 
 [GeneratedFilesSettings]
-RelativeOutputPath2=E:\Saniok\Lime Micro\Lime PCBs\LimeSDR_Mini_2v4\Altium Designer design files\Project Outputs for LimeSDR-Mini_2v4\LimeSDR-Mini_2v3_Schematic_r0.PDF
+RelativeOutputPath2=D:\Projektai\Lime Microsystems\LimeSDR-Mini\github\hardware\2v4\Project Outputs for LimeSDR-Mini_2v4\LimeSDR-Mini_2v4_Schematic_r0.PDF
 OpenOutputs2=1
 RelativeOutputPath3=
 OpenOutputs3=1
