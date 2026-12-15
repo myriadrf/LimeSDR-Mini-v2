@@ -3,15 +3,15 @@ RF Network
 
 The RF network contains matching networks, RF switches, a loopback variable attenuator and two SMA connectors (J1 - TX and J2 - RX), as shown in Figure 6.
 
-.. figure:: /images/LimeSDR-Mini_v2.2_diagrams_RFFE.png
+.. figure:: /images/LimeSDR-Mini_v2.5_diagrams_r1_RF.png
   :width: 600
 
-  Figure 6. LimeSDR Mini v2.2 RF diagram
+  Figure 6: LimeSDR Mini v2.2 RF diagram
 
 Frequency Range
 ===============
 
-Each LMS7002M RF transceiver TX and RX port is connected to a dedicated RF path, and the appropriate path should be selected according to the operating frequency. On the receive side, the wideband path (RX1_W) is recommended for frequencies below 2 GHz and the high-band path (RX1_H) for frequencies of 2 GHz and above. On the transmit side, the TX1_2 path is recommended for frequencies below 2 GHz and the TX1_1 path for frequencies of 2 GHz and above. The recommended frequency ranges for all ports are summarised in Table 5.
+Each LMS7002M RF transceiver TX and RX port is connected to a dedicated RF path, and the appropriate path should be selected according to the operating frequency. On the receive side, the wideband path (RX1_W) is recommended for frequencies below 1.7 GHz and the high-band path (RX1_H) for frequencies above 1.7 GHz. On the transmit side, the TX1_2 path is recommended for frequencies below 2 GHz and the TX1_1 path for frequencies above 2 GHz. The recommended frequency ranges for all ports are summarised in Table 5.
 
 .. note::
    The recommended frequency ranges are approximate values that cover most use cases, not hard limits of the RF paths. The optimum path may vary depending on other factors, such as the antenna and RF front-end parameters.
@@ -22,13 +22,13 @@ Each LMS7002M RF transceiver TX and RX port is connected to a dedicated RF path,
    * - RF transceiver port
      - Recommended frequency range
    * - TX1_1
-     - 2 GHz and above
+     - Above 2 GHz
    * - TX1_2
      - Below 2 GHz
    * - RX1_H
-     - 2 GHz and above
+     - Above 1.7 GHz
    * - RX1_W
-     - Below 2 GHz
+     - Below 1.7 GHz
 
 Control
 =======
